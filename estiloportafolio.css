@@ -1,0 +1,91 @@
+@charset "utf-8";
+/* CSS Document */
+
+* {
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #9E005D; /* Mantenemos el morado de los lados */
+}
+
+div#container {
+    width: 1125px;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    /* Movemos la imagen aquí */
+    background-image: url("imagenes/logo sin nombre.png"); 
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain; 
+}
+header {
+    background-color: #000000; /* */
+}
+
+header h1 {
+    color: #FFFFFF; /* */
+    padding: 58px 0px 30px 0px; /* */
+    text-align: center;
+    background-color: #9E005D; /* */
+    font-family: "Hoefler Text", "Liberation Serif", Times, serif; 
+    font-size: 4em;
+}
+
+div#container {
+    width: 1125px; /* */
+    margin: 0 auto; 
+    background-color: #FFFFFF; /* */
+    min-height: 100vh; /* Para que el blanco siempre cubra el alto de la pantalla */
+}
+
+/* Navegación Principal */
+nav ul#listasLigasNav {
+    list-style: none;
+    display: flex; /* Cambiado de float para mejor control móvil */
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav ul#listasLigasNav li {
+    margin: 30px; 
+    width: 302px; /* Corregido de 30px a 302px para que quepan tus cuadros */
+    text-align: center;
+    font-family: 'Hoefler Text', sans-serif;
+}
+
+nav ul#listasLigasNav li a {
+    text-decoration: none;
+    color: black;
+}
+
+div#intro {
+    clear: both;
+}
+
+/* Contactos Estilo Celular */
+nav#contactoscelular ul {
+    list-style: none;
+}
+
+nav#contactoscelular ul li {
+    background-color: #FFFFFF;
+    margin: 52px auto;
+    width: 580px; /* Corregido de 58px para que sea visible */
+    padding: 30px 0px;
+    border: 10px solid #777777; /* Sintaxis corregida */
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+    background-color: #777777;
+    padding: 30px 0px;
+    clear: both;
+}
+
+footer a {
+    margin: 0px 50px;
+}
